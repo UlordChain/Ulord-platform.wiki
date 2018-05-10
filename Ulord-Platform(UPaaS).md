@@ -1,5 +1,4 @@
 Welcome to the Ulord platform(UPaaS) wiki!
-# Ulord platform (UPaaS)
 Ulord platform as a service for content distribution mainly.
 
 ***
